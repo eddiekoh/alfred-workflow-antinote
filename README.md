@@ -1,6 +1,6 @@
 # Antinote for Alfred
 
-Install: double-click `Antinote.alfredworkflow`.
+Install: download the latest `.alfredworkflow` from [Releases](../../releases) and open it.
 
 | Keyword | Action |
 |---|---|
@@ -15,3 +15,13 @@ Keywords and the database path are set in the workflow configuration.
 - The database is opened read-only. Private, archived and deleted notes are left out.
 - Progress and errors appear in the Alfred debugger.
 - The unpacked workflow is in `src/`.
+
+## Release
+
+Push a tag such as `v1.0.0`, or run the **Release** action on GitHub and enter the tag.
+
+## Development
+
+`./dev.sh` builds `dist/Antinote.alfredworkflow` and opens it.
+`./dev.sh --sync` copies the files into the installed workflow (import it once first).
+`./dev.sh --build` only builds the zip.
